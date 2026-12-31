@@ -1,0 +1,386 @@
+@import "tailwindcss";
+:root{--bg:#080807;--gold:#d8b66a;--gold2:#f4dfaa;--muted:#a9a18f;--panel:#11100d}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;color:#f7f1e5;font-family:Georgia,"Times New Roman",serif}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}
+.home-shell,.wish-shell{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#302511 0%,#14110b 35%,#080807 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px;text-align:center}
+.stars{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(#e9d49c 1px,transparent 1px),radial-gradient(#b78b42 1px,transparent 1px);background-size:97px 97px,151px 151px;background-position:0 0,40px 60px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.eyebrow{font:10px/1.5 Arial,sans-serif;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}.home-shell h1,.wish-card h1,.creator-panel h1{font-size:clamp(58px,11vw,112px);font-weight:400;line-height:.88;letter-spacing:-.065em;margin:25px 0}.home-shell h1 span,.wish-card h1 span,.creator-panel h1 span,.preview-card h2 span{color:var(--gold2);font-style:italic}.intro{font:14px/1.8 Arial,sans-serif;color:#c5bdad;max-width:430px;margin:0 auto 30px}.home-actions{display:flex;flex-direction:column;align-items:center;gap:20px}.gold-button{border:1px solid #e2c77e;background:linear-gradient(120deg,#f0d99b,#bd9140);color:#171108;padding:15px 25px;border-radius:2px;font:11px Arial,sans-serif;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;transition:transform .2s,filter .2s}.gold-button:hover{transform:translateY(-2px);filter:brightness(1.08)}.quiet-link,.back-link{font:11px Arial,sans-serif;letter-spacing:.1em;color:#d8c89f}.micro,.bottom-note{font:9px Arial,sans-serif;letter-spacing:.2em;color:#82765c;margin-top:65px}.wish-top{position:absolute;top:24px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center;font:11px Arial,sans-serif;letter-spacing:.15em;color:var(--gold)}.music-button,.outline-button{border:1px solid #76613b;background:transparent;color:var(--gold2);padding:10px 14px;font:10px Arial,sans-serif;letter-spacing:.08em;cursor:pointer}.wish-card{position:relative;width:min(100%,620px);padding:55px 35px 42px;border:1px solid rgba(218,184,105,.42);background:linear-gradient(145deg,rgba(24,21,15,.96),rgba(10,10,8,.96));box-shadow:0 25px 100px #0009;animation:rise .9s ease both}.wish-card:before,.preview-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(218,184,105,.16);pointer-events:none}.ornament{font-size:30px;color:var(--gold);margin:22px 0}.wish-card h1{font-size:clamp(58px,10vw,94px);margin:15px 0}.year{font:9px Arial,sans-serif;letter-spacing:.35em;color:#b9a779}.gold-line{height:1px;width:65px;background:var(--gold);margin:30px auto}.to-line{font-size:17px;color:#d9cfb9}.to-line strong{color:var(--gold2);font-weight:400}.wish-message{font:14px/1.9 Arial,sans-serif;color:#c8c0b1;max-width:430px;margin:20px auto 30px}.footer-note{font:9px Arial,sans-serif;letter-spacing:.24em;color:#85744d;margin-top:42px}.signature{display:flex;flex-direction:column;gap:9px;color:#bcb19c;font:12px Arial,sans-serif}.signature strong{font:italic 27px Georgia;color:var(--gold2)}.sparkle-row{color:var(--gold);margin-top:12px}.reveal{animation:rise .7s ease both}.bottom-note{margin-top:25px}.glow{position:absolute;width:300px;height:300px;border-radius:50%;filter:blur(100px);opacity:.12;pointer-events:none}.glow-one{background:#d5a64f;top:10%;left:-180px}.glow-two{background:#a16b25;bottom:0;right:-180px}
+.creator-shell{min-height:100svh;display:grid;grid-template-columns:minmax(320px,520px) 1fr;background:radial-gradient(ellipse at 80% 40%,#211a0e,#080807 65%)}.creator-panel{padding:42px clamp(24px,6vw,90px);max-width:650px}.back-link{display:inline-block;margin-bottom:55px}.creator-panel h1{font-size:clamp(52px,7vw,78px);margin:18px 0}.creator-panel .intro{margin:0 0 28px}.creator-panel label{display:block;font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:18px 0}.creator-panel input,.creator-panel textarea,.share-result input{display:block;width:100%;margin-top:9px;padding:13px 14px;background:#14120e;border:1px solid #51452d;color:#f4ead3;outline:none;font:13px Arial,sans-serif;letter-spacing:normal;text-transform:none}.creator-panel textarea{resize:vertical;line-height:1.6}.creator-panel input:focus,.creator-panel textarea:focus{border-color:var(--gold)}.full{width:100%;margin-top:8px}.creator-preview{display:flex;align-items:center;justify-content:center;padding:40px}.preview-card{position:relative;text-align:center;width:min(100%,490px);padding:42px 30px;border:1px solid #9b7d43;background:linear-gradient(145deg,#1d1910,#0b0b09);box-shadow:0 20px 80px #0008}.preview-card h2{font-size:clamp(48px,6vw,72px);font-weight:400;line-height:.9;margin:18px 0}.preview-card .wish-message{font-size:12px}.preview-card .signature{margin-top:25px}.share-result{margin-top:25px;padding:18px;border:1px solid #51452d;background:#100f0c}.share-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.share-actions>*{flex:1}.loading{min-height:100vh;display:grid;place-items:center;color:var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.creator-shell{grid-template-columns:1fr}.creator-panel{padding:28px 22px}.back-link{margin-bottom:38px}.creator-preview{padding:15px 22px 45px}.wish-card{padding:45px 22px 32px}.wish-top{top:15px;left:15px;right:15px}.micro{margin-top:45px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.countdown-screen {
+  position: relative;
+  z-index: 5;
+  min-height: 70vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: countdownFade 0.7s ease both;
+}
+
+.countdown-number {
+  font-size: clamp(120px, 25vw, 230px);
+  line-height: 1;
+  font-weight: 400;
+  font-style: italic;
+  color: #f4dfaa;
+  text-shadow: 0 0 50px #d8b66a55;
+  animation: numberReveal 0.85s ease both;
+}
+
+.countdown-caption {
+  color: #d8b66a;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 0.35em;
+  margin-top: 15px;
+}
+
+.grand-reveal {
+  animation: grandReveal 1.5s ease both;
+}
+
+@keyframes countdownFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes numberReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.5);
+    filter: blur(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes grandReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.88) translateY(25px);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .countdown-screen,
+  .countdown-number,
+  .grand-reveal {
+    animation: none;
+  }
+}
+
+
+.fireworks-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.wish-top,
+.wish-card,
+.bottom-note {
+  position: relative;
+  z-index: 2;
+}
+
+.countdown-screen {
+  z-index: 2;
+}
+
+@media (max-width: 600px) {
+  .fireworks-canvas {
+    opacity: 0.65;
+  }
+}
+
+@media (max-width: 600px) {
+  .wish-shell {
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding: 90px 16px 40px;
+  }
+
+  .countdown-screen {
+    min-height: 65vh;
+    min-height: 65dvh;
+  }
+
+  .wish-card {
+    width: 100%;
+    margin: 0 auto;
+    padding: 38px 20px 30px;
+  }
+
+  .wish-top {
+    top: 18px;
+    left: 16px;
+    right: 16px;
+  }
+
+  .bottom-note {
+    margin-bottom: 10px;
+  }
+}
+.wish-top {
+  position: absolute;
+  z-index: 10;
+}
+
+
+/* =====================================
+   NEW YEAR 2027 — CELEBRATION PAGE
+===================================== */
+
+.celebration-shell {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 22px;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(115, 78, 30, 0.19), transparent 55%),
+    linear-gradient(145deg, #090806, #15110a 55%, #080706);
+  color: #f5e9cc;
+  isolation: isolate;
+}
+
+.celebration-fireworks {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.celebration-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.celebration-glow-one {
+  top: -120px;
+  left: -100px;
+  background: #d4a64e;
+}
+
+.celebration-glow-two {
+  right: -120px;
+  bottom: -120px;
+  background: #a66b31;
+}
+
+.celebration-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 760px);
+  padding: 68px 65px;
+  text-align: center;
+  border: 1px solid rgba(220, 183, 112, 0.35);
+  border-radius: 8px;
+  background: linear-gradient(
+    145deg,
+    rgba(29, 24, 16, 0.93),
+    rgba(13, 11, 8, 0.96)
+  );
+  box-shadow:
+    0 25px 100px rgba(0, 0, 0, 0.55),
+    inset 0 0 60px rgba(220, 183, 112, 0.035);
+  animation: celebration-appear 1.2s ease both;
+}
+
+.celebration-eyebrow {
+  color: #c9a96b;
+  font-size: 10px;
+  letter-spacing: 5px;
+  line-height: 1.8;
+}
+
+.celebration-ornament {
+  margin: 25px 0 15px;
+  color: #e4c27c;
+  font-size: 34px;
+}
+
+.celebration-card h1 {
+  margin: 0;
+  color: #f8edda;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 8vw, 76px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  line-height: 1.12;
+}
+
+.celebration-card h1 span {
+  color: #dfbd78;
+  text-shadow: 0 0 35px rgba(223, 189, 120, 0.2);
+}
+
+.celebration-divider {
+  width: 100px;
+  height: 1px;
+  margin: 32px auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d8b66a,
+    transparent
+  );
+}
+
+.celebration-to {
+  margin-bottom: 25px;
+  color: #d8c9a9;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+}
+
+.celebration-to strong {
+  color: #e8c77f;
+  font-weight: 500;
+}
+
+.celebration-message {
+  max-width: 550px;
+  margin: 0 auto;
+  color: #d1c5ad;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.celebration-message p {
+  margin: 0 0 20px;
+}
+
+.celebration-signature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  margin-top: 35px;
+  color: #c9b995;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+.celebration-signature strong {
+  color: #e5c27a;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.celebration-signature div {
+  margin-top: 8px;
+  color: #cda85c;
+  font-size: 18px;
+}
+
+.celebration-footer {
+  margin-top: 42px;
+  color: #a88b57;
+  font-size: 9px;
+  letter-spacing: 4px;
+  line-height: 1.8;
+}
+
+@keyframes celebration-appear {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .celebration-shell {
+    padding: 35px 14px;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .celebration-card {
+    padding: 43px 22px;
+  }
+
+  .celebration-eyebrow {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  .celebration-card h1 {
+    font-size: clamp(37px, 10vw, 52px);
+    letter-spacing: 1px;
+  }
+
+  .celebration-message {
+    font-size: 15px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .celebration-to {
+    font-size: 17px;
+  }
+
+  .celebration-footer {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration-card {
+    animation: none;
+  }
+}
+
+.celebration-shell {
+  background-image:
+    linear-gradient(
+      rgba(5, 5, 10, 0.65),
+      rgba(5, 5, 10, 0.78)
+    ),
+    url("/images/bestie.jpeg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
